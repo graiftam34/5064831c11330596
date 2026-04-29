@@ -1,0 +1,10 @@
+Video URL:
+https://graiftam34.github.io/player/?list=https://raw.githubusercontent.com/graiftam34/5064831c11330596/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://graiftam34.github.io/player/?list=https://raw.githubusercontent.com/graiftam34/5064831c11330596/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English Signs): https://user-images.dizzyhost.tech/subtitles/badb09811661427f358874852152d4a9.ass
+  - eng (English Dubtitle): https://user-images.dizzyhost.tech/subtitles/142972e95ae5d99971654e56f08e6994.ass
+  - eng (English): https://user-images.dizzyhost.tech/subtitles/471b50c5b900aedb5f8fb616f12f3abe.ass
